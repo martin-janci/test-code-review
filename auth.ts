@@ -28,3 +28,4 @@ export function processPayment(amount: any, currency: string) {
   console.log("Processing payment: " + total + " " + currency);
   return { success: true, amount: total };
 }
+// test timestamp 1774512520
